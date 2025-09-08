@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T13:20:57 IST" name="Suite" finished-at="2025-09-08T13:24:23 IST" duration-ms="205803">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T13:20:57 IST" name="testng" finished-at="2025-09-08T13:24:23 IST" duration-ms="205803">
+      <class name="testCase.TS006_CheckOut">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCase.TS006_CheckOut@17f7cd29]" started-at="2025-09-08T13:22:45 IST" name="setUp" finished-at="2025-09-08T13:23:01 IST" duration-ms="16058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_checkout(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCase.TS006_CheckOut@17f7cd29]" started-at="2025-09-08T13:23:02 IST" name="verify_checkout" data-provider="CheckoutData" finished-at="2025-09-08T13:24:22 IST" duration-ms="80683" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[yes]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[India]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Maharashtra]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pune]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Kondawa]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[411048]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[9811223344]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Adobe Photoshop]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_checkout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TS006_CheckOut@17f7cd29]" started-at="2025-09-08T13:24:22 IST" name="tearDown" finished-at="2025-09-08T13:24:23 IST" duration-ms="513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TS006_CheckOut -->
+      <class name="testCase.TS005_WishList">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCase.TS005_WishList@609cd4d8]" started-at="2025-09-08T13:22:04 IST" name="setUp" finished-at="2025-09-08T13:22:08 IST" duration-ms="3611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_wishlist(java.lang.String)[pri:0, instance:testCase.TS005_WishList@609cd4d8]" started-at="2025-09-08T13:22:08 IST" name="verify_wishlist" data-provider="SearchData" finished-at="2025-09-08T13:22:45 IST" duration-ms="36875" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[MacBook]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_wishlist -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TS005_WishList@609cd4d8]" started-at="2025-09-08T13:22:45 IST" name="tearDown" finished-at="2025-09-08T13:22:45 IST" duration-ms="541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TS005_WishList -->
+      <class name="testCase.TS002_LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCase.TS002_LoginTest@6913c1fb]" started-at="2025-09-08T13:21:14 IST" name="setUp" finished-at="2025-09-08T13:21:20 IST" duration-ms="6504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC001_VerifyLoginCredentialValidData()[pri:0, instance:testCase.TS002_LoginTest@6913c1fb]" started-at="2025-09-08T13:21:20 IST" name="TC001_VerifyLoginCredentialValidData" finished-at="2025-09-08T13:21:26 IST" depends-on-methods="testCase.TS001_AccountRegistration.registrationTest" duration-ms="5587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC001_VerifyLoginCredentialValidData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TS002_LoginTest@6913c1fb]" started-at="2025-09-08T13:21:26 IST" name="tearDown" finished-at="2025-09-08T13:21:26 IST" duration-ms="429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TS002_LoginTest -->
+      <class name="testCase.TS001_AccountRegistration">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCase.TS001_AccountRegistration@22fcf7ab]" started-at="2025-09-08T13:20:57 IST" name="setUp" finished-at="2025-09-08T13:21:05 IST" duration-ms="7064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="registrationTest()[pri:1, instance:testCase.TS001_AccountRegistration@22fcf7ab]" started-at="2025-09-08T13:21:05 IST" name="registrationTest" finished-at="2025-09-08T13:21:13 IST" duration-ms="8776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TS001_AccountRegistration@22fcf7ab]" started-at="2025-09-08T13:21:13 IST" name="tearDown" finished-at="2025-09-08T13:21:14 IST" duration-ms="418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TS001_AccountRegistration -->
+      <class name="testCase.TS003_SearchTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCase.TS003_SearchTest@66d18979]" started-at="2025-09-08T13:21:26 IST" name="setUp" finished-at="2025-09-08T13:21:30 IST" duration-ms="4117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_Search(java.lang.String)[pri:0, instance:testCase.TS003_SearchTest@66d18979]" started-at="2025-09-08T13:21:33 IST" name="verify_Search" data-provider="SearchData" finished-at="2025-09-08T13:21:40 IST" duration-ms="7052" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[MacBook]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Search -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TS003_SearchTest@66d18979]" started-at="2025-09-08T13:21:40 IST" name="tearDown" finished-at="2025-09-08T13:21:40 IST" duration-ms="405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TS003_SearchTest -->
+      <class name="testCase.TS004_AddToCart">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCase.TS004_AddToCart@bccb269]" started-at="2025-09-08T13:21:40 IST" name="setUp" finished-at="2025-09-08T13:21:43 IST" duration-ms="3389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_addToCart(java.lang.String)[pri:0, instance:testCase.TS004_AddToCart@bccb269]" started-at="2025-09-08T13:21:44 IST" name="verify_addToCart" data-provider="SearchData" finished-at="2025-09-08T13:22:03 IST" duration-ms="19761" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[MacBook]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_addToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TS004_AddToCart@bccb269]" started-at="2025-09-08T13:22:03 IST" name="tearDown" finished-at="2025-09-08T13:22:04 IST" duration-ms="633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TS004_AddToCart -->
+    </test> <!-- testng -->
+  </suite> <!-- Suite -->
+</testng-results>
